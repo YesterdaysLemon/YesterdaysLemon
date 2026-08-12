@@ -69,12 +69,12 @@ stabilize a quadrotor and race through randomized rings in 3D.
 <tr>
 <td width="50%" valign="top">
 
-### 🔬 [Open mathematics](https://github.com/YesterdaysLemon/open-graph-theory-with-prize)
+### 🔬 [Open mathematics](https://github.com/YesterdaysLemon/krenn-gu-research)
 
 Certificate-first computational research with replayable verifiers and explicit
 boundaries around what is proved, tested, or still unresolved.
 
-[Krenn–Gu](https://github.com/YesterdaysLemon/open-graph-theory-with-prize) · [Conway 99](https://github.com/YesterdaysLemon/conway-99-research) · [Erdős search](https://github.com/YesterdaysLemon/erdos-2-3-cover-search)
+[Krenn–Gu](https://github.com/YesterdaysLemon/krenn-gu-research) · [Conway 99](https://github.com/YesterdaysLemon/conway-99-research) · [Erdős search](https://github.com/YesterdaysLemon/erdos-2-3-cover-search)
 
 </td>
 <td width="50%" valign="top">
