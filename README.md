@@ -1,10 +1,6 @@
 <div align="center">
 
-<img src="./assets/manusingjackhammerwithdifficulty.gif" alt="A tiny construction worker enthusiastically operating a jackhammer" width="82" />
-&nbsp;&nbsp;
-<img src="./assets/undrkunstuksonwithhammer.gif" alt="An animated under-construction sign and hammer" width="150" />
-&nbsp;&nbsp;
-<img src="./assets/angryworkerholdingsigndoyouhaveaproblemwiththat.gif" alt="A construction worker holding an under-construction sign" width="82" />
+<img src="./assets/construction-crew-carousel.gif" alt="A rotating carousel of twelve classic under-construction GIFs" width="540" />
 
 # hiya, i'm alireza :3
 
