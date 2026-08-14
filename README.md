@@ -8,7 +8,7 @@
 
 I feel like a shepherd guiding a herd of very smart sheep these days :)
 
-[website](https://alirezaafshan.com) · [projects](https://alirezaafshan.com/projects) · [résumé](https://alirezaafshan.com/resume) · [linkedin](https://www.linkedin.com/in/alireza-afshan)
+[website](https://alirezaafshan.com) · [projects](https://alirezaafshan.com/projects) · [résumé](https://alirezaafshan.com/resume) · [linkedin](https://www.linkedin.com/in/alireza-afshan) · [♥ sponsor me](https://github.com/sponsors/YesterdaysLemon)
 
 <sub>check out my stuff, hire me, based in las vegas</sub>
 
